@@ -5,7 +5,105 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Palette and type ported from https://nulljsfx.tech/assets/css/style.css */
 @theme {
-    --font-sans: "Roboto Condensed", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+    --color-silver: #c4c4c4;
+    --color-charcoal: #1b1a18;
+    --color-warn: #cc8866;
+}
+
+@theme inline {
+    --color-base: var(--null-bg);
+    --color-surface: var(--null-bg-secondary);
+    --color-card: var(--null-card);
+    --color-line: var(--null-border);
+    --color-fg: var(--null-text);
+    --color-muted: var(--null-muted);
+    --color-accent: var(--null-accent);
+    --color-accent-ring: var(--null-accent-ring);
+
+    --shadow-card: 0 1px 3px var(--null-shadow);
+    --shadow-lift: 0 8px 24px var(--null-shadow);
+}
+
+/* Light theme (default) */
+:root {
+    --null-bg: #ffffff;
+    --null-bg-secondary: #f5f5f5;
+    --null-card: #ffffff;
+    --null-text: #1b1a18;
+    --null-muted: #666666;
+    --null-border: #dddddd;
+    --null-accent: #555555;
+    --null-accent-ring: rgba(85, 85, 85, 0.15);
+    --null-shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark theme */
+html.dark {
+    --null-bg: #1b1a18;
+    --null-bg-secondary: #131211;
+    --null-card: #232220;
+    --null-text: #e0e0e0;
+    --null-muted: #999999;
+    --null-border: #333333;
+    --null-accent: #c4c4c4;
+    --null-accent-ring: rgba(196, 196, 196, 0.15);
+    --null-shadow: rgba(0, 0, 0, 0.3);
+}
+
+@layer base {
+    html {
+        background-color: var(--null-bg);
+        scrollbar-width: thin;
+        scrollbar-color: #888888 var(--null-bg-secondary);
+    }
+
+    body {
+        background-color: var(--null-bg);
+        color: var(--null-text);
+        font-family: var(--font-sans);
+        line-height: 1.6;
+        scrollbar-width: thin;
+        scrollbar-color: #888888 var(--null-bg-secondary);
+    }
+
+    ::selection {
+        background-color: #c4c4c4;
+        color: #1b1a18;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    [tabindex]:focus-visible {
+        outline: 2px solid var(--null-accent);
+        outline-offset: 2px;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--null-bg-secondary);
+        border-radius: 3px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #888888, #666666);
+        border-radius: 3px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #aaaaaa, #888888);
+    }
 }

@@ -4,427 +4,12 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111013" />
+    <meta name="theme-color" content="#1b1a18" />
     <meta name="description" content="Catalog of Steve Wallis's camping locations." />
     <title>HUNKER DOWN CATALOG</title>
     <link rel="icon" href="https://fav.farm/🏕️" />
 
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-    <link href="./assets/css/style.css" rel="stylesheet">
-    <!-- <style type="text/tailwindcss"> -->
-    <!--     @custom-variant dark (&:where(.dark, .dark *)); -->
-    <!---->
-    <!--   @theme { -->
-    <!--     --font-sans: "Roboto Condensed", ui-sans-serif, system-ui, sans-serif; -->
-    <!--     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; -->
-    <!--   } -->
-    <!-- </style> -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet" />
-    <style>
-        :root {
-            --paper: #f3eee0;
-            --panel: #fffdf5;
-            --wash: #e7dfc9;
-            --ink: #12100e;
-            --ink-soft: #35302a;
-            --muted: #6a6355;
-            --faint: #8a8372;
-            --line: #12100e;
-            --active: #ffd400;
-            --accent: #d10062;
-            --cyan: #23d3ff;
-            --orange: #ff7a18;
-            --note: #ffec6e;
-            --shadow: #12100e;
-            --dot: rgba(18, 16, 14, 0.16);
-            --on-accent: #12100e;
-            --font-display: "Anton", "Arial Black", Impact, sans-serif;
-            --font-body: "Archivo", Tahoma, Verdana, Arial, sans-serif;
-            --font-label: "IBM Plex Mono", "Courier New", ui-monospace, monospace;
-        }
-
-        html.dark {
-            --paper: #111013;
-            --panel: #1b1a20;
-            --wash: #28272e;
-            --ink: #f6f0df;
-            --ink-soft: #e3dcc9;
-            --muted: #b4ac99;
-            --faint: #8f8877;
-            --line: #f6f0df;
-            --active: #c6ff3d;
-            --accent: #ff5fa8;
-            --cyan: #4fd8ff;
-            --orange: #ffa04d;
-            --shadow: #f6f0df;
-            --dot: rgba(246, 240, 223, 0.13);
-        }
-
-        [x-cloak] {
-            display: none !important;
-        }
-
-        /* --- base canvas ------------------------------------------------------ */
-
-        html {
-            background-color: var(--paper);
-        }
-
-        body {
-            background-image: radial-gradient(var(--dot) 1px, transparent 1.4px);
-            background-size: 18px 18px;
-            background-attachment: fixed;
-            color: var(--ink);
-            font-family: var(--font-body);
-        }
-
-        /* higher specificity than body's bg-zinc-50 / dark:bg-zinc-900 utilities */
-        body[class] {
-            background-color: var(--paper);
-        }
-
-        h1,
-        h2,
-        h3,
-        header a[href="#top"] {
-            font-family: var(--font-display);
-            font-weight: 400;
-            text-transform: uppercase;
-            letter-spacing: 0.015em;
-        }
-
-        header a[href="#top"] {
-            letter-spacing: 0.06em;
-        }
-
-        .font-mono {
-            font-family: var(--font-label);
-        }
-
-        /* --- geometry: no soft corners, chunky rules, hard shadows ------------ */
-
-        [class*="rounded-"] {
-            border-radius: 0;
-        }
-
-        .border {
-            border-width: 3px;
-            border-style: solid;
-            border-color: var(--line);
-        }
-
-        .border-t {
-            border-top-width: 3px;
-            border-color: var(--line);
-        }
-
-        .border-b {
-            border-bottom-width: 3px;
-            border-color: var(--line);
-        }
-
-        [class*="border-"] {
-            border-color: var(--line);
-        }
-
-        .border-dashed {
-            border-style: dashed;
-        }
-
-        .shadow-sm,
-        .shadow-lg {
-            box-shadow: 6px 6px 0 var(--shadow);
-        }
-
-        /* --- surfaces --------------------------------------------------------- */
-
-        .bg-zinc-50,
-        .bg-white,
-        [class*="bg-zinc-900/30"] {
-            background-color: var(--panel);
-        }
-
-        .bg-white\/90 {
-            background-color: var(--panel);
-        }
-
-        .bg-zinc-100 {
-            background-color: var(--wash);
-        }
-
-        .bg-zinc-200 {
-            background-color: var(--active);
-        }
-
-        .bg-zinc-300 {
-            background-color: var(--faint);
-        }
-
-        .bg-zinc-500 {
-            background-color: var(--ink);
-        }
-
-        .bg-zinc-900,
-        .bg-zinc-950 {
-            background-color: #000;
-        }
-
-        .bg-amber-50\/70 {
-            background-color: var(--note);
-        }
-
-        .bg-sky-100 {
-            background-color: var(--cyan);
-        }
-
-        .bg-orange-100 {
-            background-color: var(--orange);
-        }
-
-        .bg-sky-500,
-        .bg-orange-500 {
-            background-color: var(--on-accent);
-        }
-
-        /* --- type colours ----------------------------------------------------- */
-
-        .text-zinc-800,
-        .text-zinc-900 {
-            color: var(--ink);
-        }
-
-        .text-zinc-600 {
-            color: var(--ink-soft);
-        }
-
-        .text-zinc-500 {
-            color: var(--muted);
-        }
-
-        .text-zinc-400 {
-            color: var(--faint);
-        }
-
-        .text-sky-700,
-        .dark\:text-sky-300 {
-            color: var(--accent);
-        }
-
-        .text-red-400 {
-            color: var(--accent);
-        }
-
-        .text-amber-800,
-        .text-amber-900\/80,
-        .dark\:text-amber-200,
-        .dark\:text-amber-100\/70 {
-            color: var(--on-accent);
-        }
-
-        .dark\:text-zinc-50,
-        .dark\:text-zinc-100,
-        .dark\:text-zinc-200,
-        .dark\:text-zinc-300 {
-            color: var(--ink);
-        }
-
-        .dark\:text-zinc-400,
-        .dark\:text-zinc-500 {
-            color: var(--muted);
-        }
-
-        .dark\:text-orange-300 {
-            color: var(--orange);
-        }
-
-        /* badge text sits on bright fills, so keep it dark on top of the above */
-        .bg-sky-100,
-        .bg-orange-100 {
-            color: var(--on-accent);
-        }
-
-        /* --- active / selected controls --------------------------------------- */
-
-        button.bg-zinc-200,
-        button.dark\:bg-zinc-700 {
-            background-color: var(--active);
-            color: var(--on-accent);
-            border-color: var(--on-accent);
-        }
-
-        button[aria-pressed="true"] {
-            color: var(--on-accent);
-        }
-
-        button[aria-pressed="true"] * {
-            color: var(--on-accent);
-        }
-
-        /* carousel pips: flat squares, never lime */
-        button[aria-label="Show satellite map"],
-        button[aria-label="Show video"] {
-            background-color: var(--faint);
-        }
-
-        button[aria-label="Show satellite map"].bg-zinc-500,
-        button[aria-label="Show video"].bg-zinc-500 {
-            background-color: var(--accent);
-        }
-
-        /* --- hover states ------------------------------------------------------ */
-
-        .hover\:bg-zinc-50:hover,
-        .hover\:bg-zinc-100:hover,
-        .hover\:bg-zinc-200:hover,
-        .dark\:hover\:bg-zinc-800:hover,
-        .dark\:hover\:bg-zinc-800\/50:hover {
-            background-color: var(--wash);
-        }
-
-        .hover\:bg-zinc-400:hover,
-        .dark\:hover\:bg-zinc-500:hover {
-            background-color: var(--accent);
-        }
-
-        .hover\:text-zinc-900:hover,
-        .hover\:text-zinc-700:hover,
-        .dark\:hover\:text-zinc-100:hover,
-        .dark\:hover\:text-zinc-200:hover,
-        .hover\:text-sky-700:hover,
-        .dark\:hover\:text-sky-300:hover {
-            color: var(--accent);
-        }
-
-        [class*="hover:border-"]:hover {
-            border-color: var(--accent);
-        }
-
-        .hover\:underline:hover {
-            text-decoration-thickness: 3px;
-            text-underline-offset: 3px;
-        }
-
-        @media (hover: hover) {
-            button.group:hover {
-                transform: translate(-2px, -2px);
-                box-shadow: 9px 9px 0 var(--shadow);
-            }
-
-            header>div>button:hover {
-                background-color: var(--active);
-                color: var(--on-accent);
-            }
-        }
-
-        /* --- search field ------------------------------------------------------ */
-
-        #camp-search {
-            background-color: var(--panel);
-            border-color: var(--line);
-            color: var(--ink);
-            font-family: var(--font-label);
-            font-size: 0.8125rem;
-        }
-
-        #camp-search::placeholder {
-            color: var(--faint);
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-        }
-
-        #camp-search:focus {
-            outline: none;
-            box-shadow: 4px 4px 0 var(--shadow);
-        }
-
-        /* --- header toggle button --------------------------------------------- */
-
-        header>div>button {
-            background-color: var(--panel);
-            border: 3px solid var(--line);
-            box-shadow: 4px 4px 0 var(--shadow);
-            color: var(--ink);
-        }
-
-        header>div>button:active {
-            transform: translate(3px, 3px);
-            box-shadow: 0 0 0 var(--shadow);
-        }
-
-        /* --- highlighter on the headline -------------------------------------- */
-
-        h1 .text-sky-700,
-        h1 .dark\:text-sky-300 {
-            box-shadow: inset 0 -0.16em 0 var(--active);
-        }
-
-        /* --- links, selection, focus, scrollbars ------------------------------ */
-
-        .hover-underline {
-            position: relative;
-            text-decoration: none;
-        }
-
-        .hover-underline::after {
-            position: absolute;
-            bottom: -3px;
-            left: 0;
-            width: 100%;
-            height: 3px;
-            content: '';
-            background-color: currentColor;
-            transform: scaleX(0);
-            transform-origin: bottom right;
-            transition: transform 0.2s steps(4, end);
-        }
-
-        .hover-underline:hover::after {
-            transform: scaleX(1);
-            transform-origin: bottom left;
-        }
-
-        ::selection {
-            background-color: var(--active);
-            color: var(--on-accent);
-        }
-
-        a:focus-visible,
-        button:focus-visible,
-        input:focus-visible,
-        [tabindex]:focus-visible {
-            outline: 3px solid var(--accent);
-            outline-offset: 2px;
-        }
-
-        .scrollbar-thin {
-            scrollbar-color: var(--line) var(--wash);
-            scrollbar-width: thin;
-        }
-
-        .scrollbar-thin::-webkit-scrollbar {
-            width: 10px;
-        }
-
-        .scrollbar-thin::-webkit-scrollbar-track {
-            background: var(--wash);
-        }
-
-        .scrollbar-thin::-webkit-scrollbar-thumb {
-            background: var(--line);
-            border-radius: 0;
-        }
-
-        /* keep the responsive divider behaviour of the stats block */
-        @media (min-width: 40rem) {
-            .sm\:border-t-0 {
-                border-top-width: 0;
-            }
-        }
-    </style>
+    <link href="./assets/css/style.css" rel="stylesheet" />
     <script>
         try {
             if (localStorage.getItem('camp-theme') === 'light') {
@@ -436,23 +21,18 @@
     </script>
 </head>
 
-<body
-    class="min-h-screen overflow-x-hidden bg-zinc-50 font-sans text-zinc-800 antialiased selection:bg-zinc-300 selection:text-zinc-900 transition-colors duration-300 dark:bg-zinc-900 dark:text-zinc-200 dark:selection:bg-zinc-700 dark:selection:text-zinc-100">
+<body class="min-h-screen overflow-x-hidden bg-base font-sans text-fg antialiased transition-colors duration-300">
     <div x-data="campExplorer" x-init="init" class="relative isolate min-h-screen overflow-hidden">
         <div class="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-5 py-7 sm:px-8 sm:py-10 lg:px-10">
             <header class="flex items-center justify-between">
                 <a href="#top"
-                    class="text-xl font-bold uppercase tracking-[0.28em] transition-colors hover:text-sky-700 dark:hover:text-sky-300 sm:text-2xl">
-                    🏕️HUNKERDOWN<span class="text-red-400 dark:text-zinc-500">catalog.</span>
+                    class="text-xl font-semibold uppercase tracking-[0.14em] text-fg transition-colors hover:text-accent sm:text-2xl">
+                    🏕️HUNKERDOWN<span class="text-accent">catalog.</span>
                 </a>
 
                 <div class="flex items-center gap-4 sm:gap-6">
-                    <!-- <span -->
-                    <!--     class="hidden font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500 sm:inline dark:text-zinc-400"> -->
-                    <!--     Catalogged <span x-text="locations.length"></span> locations -->
-                    <!-- </span> -->
                     <button type="button" @click="toggleTheme"
-                        class="rounded-full p-2 transition-colors hover:bg-zinc-200 focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:hover:bg-zinc-800"
+                        class="flex h-[38px] w-[38px] items-center justify-center rounded-full border border-line bg-surface text-muted shadow-card transition-all hover:scale-105 hover:border-muted hover:text-fg focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring"
                         :aria-label="theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'">
                         <svg x-show="theme === 'dark'" x-cloak aria-hidden="true" class="h-5 w-5" fill="none"
                             stroke="currentColor" viewBox="0 0 24 24">
@@ -471,55 +51,48 @@
             <main id="top" class="flex-1 pt-10">
                 <section class="mb-10 flex flex-col justify-between gap-8 sm:mb-14 sm:flex-row sm:items-end">
                     <div>
-                        <!-- <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-zinc-500 dark:text-zinc-400"> -->
-                        <!--     Camping / hunker down locations -->
-                        <!-- </p> -->
-                        <h1 class="mt-4 max-w-2xl text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl">
+                        <h1 class="mt-4 max-w-2xl text-4xl font-bold leading-[1.05] tracking-tight text-fg sm:text-6xl">
                             Catalog of
-                            <span class="text-sky-700 dark:text-sky-300">Steve Wallis</span>'s
+                            <span class="text-accent">Steve Wallis</span>'s
                             camping locations.
                         </h1>
-                        <!-- <p class="mt-5 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400"> -->
-                        <!--     Catalog of Steve Wallis's camping locations. -->
-                        <!---->
-                        <!-- </p> -->
                     </div>
 
-                    <div
-                        class="flex shrink-0 gap-8 border-t border-zinc-200 pt-4 sm:border-t-0 sm:pt-0 dark:border-zinc-800">
+                    <div class="flex shrink-0 gap-8 border-t border-line pt-4 sm:border-t-0 sm:pt-0">
                         <div>
-                            <p class="font-mono text-2xl font-medium tracking-tight" x-text="locations.length"></p>
-                            <p class="mt-1 text-xs uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-400">
+                            <p class="text-2xl font-semibold tabular-nums tracking-tight text-fg"
+                                x-text="locations.length"></p>
+                            <p class="mt-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">
                                 cataloged
                                 spots</p>
                         </div>
                         <div>
-                            <p class="font-mono text-2xl font-medium tracking-tight" x-text="stealthCount"></p>
-                            <p class="mt-1 text-xs uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-400">stealth
+                            <p class="text-2xl font-semibold tabular-nums tracking-tight text-fg" x-text="stealthCount">
+                            </p>
+                            <p class="mt-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">stealth
                             </p>
                         </div>
                     </div>
                 </section>
 
                 <section class="grid items-stretch gap-6 lg:grid-cols-[minmax(0,0.86fr)_minmax(0,1.14fr)] lg:gap-8">
-                    <div
-                        class="flex min-w-0 flex-col rounded-2xl border border-zinc-200 bg-zinc-50 shadow-sm dark:border-zinc-800 dark:bg-zinc-900/30">
-                        <div class="border-b border-zinc-200 p-4 dark:border-zinc-800 sm:p-5">
+                    <div class="flex min-w-0 flex-col rounded-lg border border-line bg-card shadow-card">
+                        <div class="border-b border-line p-4 sm:p-5">
                             <form @submit.prevent>
                                 <label for="camp-search" class="sr-only">Search camping locations</label>
                                 <div class="relative">
                                     <svg aria-hidden="true"
-                                        class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400"
+                                        class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted"
                                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
                                             d="m21 21-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z" />
                                     </svg>
                                     <input id="camp-search" x-model.debounce.200ms="search"
                                         @keydown.escape="search = ''" type="search" autocomplete="off"
-                                        placeholder="Search places, cities, or notes"
-                                        class="w-full rounded-xl border border-zinc-200 bg-white py-3 pl-10 pr-10 text-sm text-zinc-800 outline-none transition placeholder:text-zinc-400 focus:border-zinc-400 focus:ring-2 focus:ring-zinc-200 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100 dark:placeholder:text-zinc-500 dark:focus:border-zinc-500 dark:focus:ring-zinc-700" />
+                                        placeholder="Search titles, places, cities, etc..."
+                                        class="w-full rounded-lg border border-line bg-surface py-3 pl-10 pr-10 text-sm text-fg outline-none transition placeholder:text-muted focus:border-accent focus:ring-[3px] focus:ring-accent-ring" />
                                     <button x-show="search" x-cloak type="button" @click="search = ''"
-                                        class="absolute right-2.5 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-zinc-400 transition hover:bg-zinc-100 hover:text-zinc-700 dark:hover:bg-zinc-800 dark:hover:text-zinc-200"
+                                        class="absolute right-2.5 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-muted transition hover:bg-line/50 hover:text-fg"
                                         aria-label="Clear search">
                                         <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor"
                                             viewBox="0 0 24 24">
@@ -531,45 +104,45 @@
 
                             <div class="mt-4 flex flex-wrap gap-2">
                                 <button type="button" @click="filter = 'all'"
-                                    :class="filter === 'all' ? 'bg-zinc-200 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-50' : 'text-zinc-600 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-800'"
-                                    class="rounded-full px-3 py-1.5 text-sm font-medium transition-colors">
+                                    :class="filter === 'all' ? 'border-silver bg-silver text-charcoal shadow-card' : 'border-line text-muted hover:border-muted hover:text-fg'"
+                                    class="rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                     All
-                                    <span class="ml-1 font-mono text-[10px] opacity-60" x-text="count('all')"></span>
+                                    <span class="ml-1 text-[10px] tabular-nums opacity-60" x-text="count('all')"></span>
                                 </button>
                                 <button type="button" @click="filter = 'stealth'"
-                                    :class="filter === 'stealth' ? 'bg-zinc-200 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-50' : 'text-zinc-600 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-800'"
-                                    class="rounded-full px-3 py-1.5 text-sm font-medium transition-colors">
+                                    :class="filter === 'stealth' ? 'border-silver bg-silver text-charcoal shadow-card' : 'border-line text-muted hover:border-muted hover:text-fg'"
+                                    class="rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                     Stealth
-                                    <span class="ml-1 font-mono text-[10px] opacity-60"
+                                    <span class="ml-1 text-[10px] tabular-nums opacity-60"
                                         x-text="count('stealth')"></span>
                                 </button>
                                 <button type="button" @click="filter = 'non-stealth'"
-                                    :class="filter === 'non-stealth' ? 'bg-zinc-200 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-50' : 'text-zinc-600 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-800'"
-                                    class="rounded-full px-3 py-1.5 text-sm font-medium transition-colors">
+                                    :class="filter === 'non-stealth' ? 'border-silver bg-silver text-charcoal shadow-card' : 'border-line text-muted hover:border-muted hover:text-fg'"
+                                    class="rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                     Non-stealth
-                                    <span class="ml-1 font-mono text-[10px] opacity-60"
+                                    <span class="ml-1 text-[10px] tabular-nums opacity-60"
                                         x-text="count('non-stealth')"></span>
                                 </button>
                             </div>
 
                             <div
-                                class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4 dark:border-zinc-800">
+                                class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
                                 <div class="flex items-center gap-2">
                                     <span
-                                        class="mr-1 font-mono text-[10px] uppercase tracking-[0.18em] text-zinc-400">Sort</span>
+                                        class="mr-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-muted">Sort</span>
                                     <button type="button" @click="sortKey = 'date'"
-                                        :class="sortKey === 'date' ? 'bg-zinc-200 text-zinc-900 dark:bg-zinc-700 dark:text-zinc-100' : 'text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-200'"
-                                        class="rounded-md px-2 py-1 text-xs font-medium transition-colors">
+                                        :class="sortKey === 'date' ? 'border-muted bg-card text-fg shadow-card' : 'border-transparent text-muted hover:text-fg'"
+                                        class="rounded-md border px-2 py-1 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                         Date
                                     </button>
                                     <button type="button" @click="sortKey = 'name'"
-                                        :class="sortKey === 'name' ? 'bg-zinc-200 text-zinc-900 dark:bg-zinc-700 dark:text-zinc-100' : 'text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-200'"
-                                        class="rounded-md px-2 py-1 text-xs font-medium transition-colors">
+                                        :class="sortKey === 'name' ? 'border-muted bg-card text-fg shadow-card' : 'border-transparent text-muted hover:text-fg'"
+                                        class="rounded-md border px-2 py-1 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                         Name
                                     </button>
                                 </div>
                                 <button type="button" @click="sortDirection = sortDirection === 'asc' ? 'desc' : 'asc'"
-                                    class="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs font-medium text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:hover:bg-zinc-800 dark:hover:text-zinc-200"
+                                    class="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-xs font-medium text-muted transition-all hover:-translate-y-px hover:border-muted hover:text-fg focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring"
                                     :aria-label="sortDirection === 'asc' ? 'Sort descending' : 'Sort ascending'">
                                     <svg x-show="sortDirection === 'asc'" aria-hidden="true" class="h-3.5 w-3.5"
                                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -587,39 +160,37 @@
                         </div>
 
                         <div class="flex items-center justify-between px-4 py-3 sm:px-5">
-                            <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-400">
+                            <p class="text-[11px] font-semibold uppercase tabular-nums tracking-[0.12em] text-muted">
                                 <span x-text="filteredLocations.length"></span> results
                             </p>
                             <button x-show="search || filter !== 'all'" x-cloak type="button" @click="clearFilters"
-                                class="text-xs font-medium text-zinc-500 transition hover:text-zinc-900 dark:hover:text-zinc-100">
+                                class="text-xs font-medium text-muted underline-offset-4 transition-colors hover:text-fg hover:underline">
                                 Reset filters
                             </button>
                         </div>
 
                         <div class="relative lg:min-h-0 lg:flex-1">
                             <div
-                                class="scrollbar-thin max-h-[60vh] space-y-2 overflow-y-auto overscroll-contain p-3 sm:p-4 lg:absolute lg:inset-0 lg:max-h-none">
+                                class="max-h-[60vh] space-y-2 overflow-y-auto overscroll-contain p-3 sm:p-4 lg:absolute lg:inset-0 lg:max-h-none">
                                 <template x-for="camp in filteredLocations" :key="camp.location">
                                     <button type="button" @click="selectCamp(camp.location)"
-                                        :class="activeCamp?.location === camp.location ? 'border-zinc-300 bg-zinc-200 text-zinc-900 shadow-sm dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-50' : 'border-zinc-200 bg-white text-zinc-800 hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900/30 dark:text-zinc-200 dark:hover:border-zinc-700 dark:hover:bg-zinc-800/50'"
+                                        :class="activeCamp?.location === camp.location ? 'border-muted bg-surface text-fg shadow-card' : 'border-line bg-card text-fg hover:border-muted'"
                                         :aria-pressed="activeCamp?.location === camp.location"
-                                        class="group w-full rounded-xl border p-4 text-left transition-all focus:outline-none focus:ring-2 focus:ring-sky-500/50">
+                                        class="group w-full rounded-md border p-4 text-left transition-all hover:-translate-y-1 hover:shadow-lift focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                         <div class="flex items-center justify-between gap-3">
                                             <time
-                                                class="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500 dark:text-zinc-400"
+                                                class="text-[11px] font-semibold uppercase tabular-nums tracking-[0.12em] text-muted"
                                                 :datetime="camp.date" x-text="formatDateShort(camp.date)"></time>
                                             <span
-                                                class="inline-flex items-center gap-1.5 rounded-full px-2 py-1 font-mono text-[9px] uppercase tracking-[0.14em]"
-                                                :class="camp.stealth ? 'bg-orange-100 text-orange-700 dark:bg-orange-300/10 dark:text-orange-300' : 'bg-sky-100 text-sky-700 dark:bg-sky-300/10 dark:text-sky-300'">
+                                                class="inline-flex items-center gap-1.5 rounded-[3px] border border-line bg-surface px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-muted">
                                                 <span class="h-1.5 w-1.5 rounded-full"
-                                                    :class="camp.stealth ? 'bg-orange-500' : 'bg-sky-500'"></span>
+                                                    :class="camp.stealth ? 'bg-warn' : 'bg-accent'"></span>
                                                 <span x-text="camp.stealth ? 'Stealth' : 'Non-stealth'"></span>
                                             </span>
                                         </div>
-                                        <h2 class="mt-3 text-lg font-semibold leading-tight tracking-tight"
+                                        <h2 class="mt-3 text-lg font-semibold leading-tight tracking-tight text-fg"
                                             x-text="camp.title"></h2>
-                                        <div
-                                            class="mt-2 flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
+                                        <div class="mt-2 flex items-center gap-2 text-sm text-muted">
                                             <svg aria-hidden="true" class="h-3.5 w-3.5" fill="none"
                                                 stroke="currentColor" viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
@@ -633,18 +204,18 @@
 
                                 <div x-show="filteredLocations.length === 0" x-cloak class="px-4 py-14 text-center">
                                     <div
-                                        class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-zinc-100 text-zinc-400 dark:bg-zinc-800">
+                                        class="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-line bg-surface text-muted">
                                         <svg aria-hidden="true" class="h-5 w-5" fill="none" stroke="currentColor"
                                             viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
                                                 d="m21 21-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z" />
                                         </svg>
                                     </div>
-                                    <h3 class="mt-4 font-semibold">🏕️ No camps found</h3>
-                                    <p class="mt-1 text-sm text-zinc-500 dark:text-zinc-400">Try a different search or
+                                    <h3 class="mt-4 font-semibold text-fg">🏕️ No camps found</h3>
+                                    <p class="mt-1 text-sm text-muted">Try a different search or
                                         filter.</p>
                                     <button type="button" @click="clearFilters"
-                                        class="mt-4 text-sm font-medium text-sky-700 hover:underline dark:text-sky-300">
+                                        class="mt-4 text-sm font-medium text-fg underline-offset-4 hover:underline">
                                         Clear all filters
                                     </button>
                                 </div>
@@ -655,18 +226,12 @@
                     <div id="camp-details" class="min-w-0 scroll-mt-6">
                         <template x-if="activeCamp">
                             <article
-                                class="min-w-0 max-w-full overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50 shadow-sm dark:border-zinc-800 dark:bg-zinc-900/30">
-                                <div class="border-b border-zinc-200 p-6 dark:border-zinc-800 sm:p-8">
-                                    <!-- <div class="flex flex-wrap items-center justify-between gap-3"> -->
-                                    <!--     <p class="font-mono text-[10px] uppercase tracking-[0.25em] text-zinc-400"> -->
-                                    <!--         Selected location</p> -->
-                                    <!-- </div> -->
-
-                                    <h2 class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl"
+                                class="min-w-0 max-w-full overflow-hidden rounded-lg border border-line bg-card shadow-card">
+                                <div class="border-b border-line p-6 sm:p-8">
+                                    <h2 class="text-3xl font-bold leading-tight tracking-tight text-fg sm:text-4xl"
                                         x-text="activeCamp.title"></h2>
 
-                                    <div
-                                        class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-zinc-500 dark:text-zinc-400">
+                                    <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
                                         <span class="inline-flex items-center gap-2">
                                             <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor"
                                                 viewBox="0 0 24 24">
@@ -687,10 +252,9 @@
                                                 x-text="formatDate(activeCamp.date)"></time>
                                         </span>
                                         <span
-                                            class="ml-auto inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.15em]"
-                                            :class="activeCamp.stealth ? 'bg-orange-100 text-orange-700 dark:bg-orange-300/10 dark:text-orange-300' : 'bg-sky-100 text-sky-700 dark:bg-sky-300/10 dark:text-sky-300'">
+                                            class="ml-auto inline-flex items-center gap-1.5 whitespace-nowrap rounded-[3px] border border-line bg-surface px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.08em] text-muted">
                                             <span class="h-1.5 w-1.5 rounded-full"
-                                                :class="activeCamp.stealth ? 'bg-orange-500' : 'bg-sky-500'"></span>
+                                                :class="activeCamp.stealth ? 'bg-warn' : 'bg-accent'"></span>
                                             <span
                                                 x-text="activeCamp.stealth ? 'Stealth camping' : 'Non-stealth camping'"></span>
                                         </span>
@@ -699,16 +263,16 @@
                                     <div class="mt-7 overflow-hidden">
                                         <a :href="youtubeWatchUrl(activeCamp.video_id)" target="_blank"
                                             rel="noopener noreferrer"
-                                            class="group float-left mr-5 mb-3 block w-32 max-w-full overflow-hidden rounded-xl border border-zinc-200 bg-zinc-200 focus:outline-none focus:ring-2 focus:ring-sky-500/50 dark:border-zinc-700 dark:bg-zinc-800 sm:mr-6 sm:w-56 lg:w-64">
+                                            class="group float-left mr-5 mb-3 block w-32 max-w-full overflow-hidden rounded-md border border-line bg-surface shadow-card transition-all hover:-translate-y-0.5 hover:shadow-lift focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring sm:mr-6 sm:w-56 lg:w-64">
                                             <div class="relative aspect-video overflow-hidden">
                                                 <img :src="youtubeThumbnailUrl(activeCamp.video_id)"
                                                     :alt="`${activeCamp.title} thumbnail`"
                                                     class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                                                     loading="lazy" />
                                                 <span
-                                                    class="absolute inset-0 flex items-center justify-center bg-zinc-950/20 transition group-hover:bg-zinc-950/35">
+                                                    class="absolute inset-0 flex items-center justify-center bg-black/30 transition group-hover:bg-black/50">
                                                     <span
-                                                        class="flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-zinc-900 shadow-lg transition group-hover:scale-105">
+                                                        class="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-card text-muted shadow-lift transition group-hover:scale-105 group-hover:border-silver group-hover:text-fg">
                                                         <svg aria-hidden="true" class="ml-0.5 h-5 w-5"
                                                             fill="currentColor" viewBox="0 0 24 24">
                                                             <path
@@ -718,46 +282,43 @@
                                                 </span>
                                             </div>
                                         </a>
-                                        <p
-                                            class="min-w-0 text-base leading-relaxed text-zinc-600 sm:text-lg dark:text-zinc-300">
-                                            <b class="text-zinc-500 dark:text-zinc-400">YouTube Description:
+                                        <p class="min-w-0 text-base leading-relaxed text-fg sm:text-lg">
+                                            <b class="text-muted">YouTube Description:
                                             </b><br><span x-text="activeCamp.description"></span>
                                         </p>
                                     </div>
                                     <div class="clear-both"></div>
 
                                     <div x-show="activeCamp.note" x-cloak
-                                        class="mt-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 dark:border-amber-300/20 dark:bg-amber-300/5">
-                                        <div class="flex items-center gap-2 text-amber-800 dark:text-amber-200">
+                                        class="mt-6 rounded-r-md border border-line border-l-[3px] border-l-warn/60 bg-surface p-4">
+                                        <div class="flex items-center gap-2 text-[#a35a38] dark:text-warn">
                                             <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor"
                                                 viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
                                                     d="M12 9v4m0 4h.01M10.3 4.5 2.8 17.2A2 2 0 004.5 20h15a2 2 0 001.7-2.8L13.7 4.5a2 2 0 00-3.4 0z" />
                                             </svg>
-                                            <span class="text-xs font-semibold uppercase tracking-[0.2em]">Developer
+                                            <span class="text-xs font-semibold uppercase tracking-[0.12em]">Developer
                                                 Note</span>
                                         </div>
-                                        <p class="mt-2 text-sm leading-relaxed text-amber-900/80 dark:text-amber-100/70"
-                                            x-text="activeCamp.note"></p>
+                                        <p class="mt-2 text-sm leading-relaxed text-muted" x-text="activeCamp.note"></p>
                                     </div>
                                 </div>
 
-                                <div
-                                    class="min-w-0 max-w-full border-t border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900/30">
+                                <div class="min-w-0 max-w-full border-t border-line bg-card">
                                     <div
-                                        class="flex flex-wrap items-center justify-between gap-4 border-b border-zinc-200 px-5 py-4 dark:border-zinc-800 sm:px-6">
+                                        class="flex flex-wrap items-center justify-between gap-4 border-b border-line px-5 py-4 sm:px-6">
                                         <div>
                                             <div class="mt-1 flex items-center gap-2">
-                                                <h3 class="text-sm font-semibold uppercase tracking-[0.18em]"
+                                                <h3 class="text-[11px] font-semibold uppercase tracking-[0.12em] text-fg"
                                                     x-text="activeEmbed === 'map' ? 'Satellite map' : 'YouTube video'">
                                                 </h3>
-                                                <span class="font-mono text-[10px] text-zinc-400"
+                                                <span class="tabular-nums text-[10px] text-muted"
                                                     x-text="activeEmbed === 'map' ? '01' : '02'"></span>
                                             </div>
                                         </div>
                                         <div class="flex items-center gap-2">
                                             <button type="button" @click="previousEmbed"
-                                                class="flex h-8 w-8 items-center justify-center rounded-full border border-zinc-200 text-zinc-500 transition hover:border-zinc-400 hover:bg-zinc-100 hover:text-zinc-900 focus:outline-none focus:ring-2 focus:ring-sky-500/50 dark:border-zinc-700 dark:text-zinc-400 dark:hover:border-zinc-500 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                                                class="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-card text-muted transition-all hover:border-muted hover:text-fg focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring"
                                                 aria-label="Previous media">
                                                 <svg aria-hidden="true" class="h-4 w-4" fill="none"
                                                     stroke="currentColor" viewBox="0 0 24 24">
@@ -766,7 +327,7 @@
                                                 </svg>
                                             </button>
                                             <button type="button" @click="nextEmbed"
-                                                class="flex h-8 w-8 items-center justify-center rounded-full border border-zinc-200 text-zinc-500 transition hover:border-zinc-400 hover:bg-zinc-100 hover:text-zinc-900 focus:outline-none focus:ring-2 focus:ring-sky-500/50 dark:border-zinc-700 dark:text-zinc-400 dark:hover:border-zinc-500 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                                                class="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-card text-muted transition-all hover:border-muted hover:text-fg focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring"
                                                 aria-label="Next media">
                                                 <svg aria-hidden="true" class="h-4 w-4" fill="none"
                                                     stroke="currentColor" viewBox="0 0 24 24">
@@ -777,11 +338,11 @@
                                         </div>
                                     </div>
 
-                                    <div class="flex gap-1 border-b border-zinc-200 p-2 dark:border-zinc-800">
+                                    <div class="flex gap-1 border-b border-line p-2">
                                         <button type="button" @click="setEmbed('map')"
                                             :aria-pressed="activeEmbed === 'map'"
-                                            :class="activeEmbed === 'map' ? 'bg-zinc-200 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-50' : 'text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100'"
-                                            class="flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold uppercase tracking-[0.15em] transition-colors">
+                                            :class="activeEmbed === 'map' ? 'border-muted bg-surface text-fg shadow-card' : 'border-transparent text-muted hover:border-line hover:text-fg'"
+                                            class="flex flex-1 items-center justify-center gap-2 rounded-md border px-3 py-2 text-xs font-semibold uppercase tracking-[0.1em] transition-colors focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                             <svg aria-hidden="true" class="h-3.5 w-3.5" fill="none"
                                                 stroke="currentColor" viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
@@ -793,8 +354,8 @@
                                         </button>
                                         <button type="button" @click="setEmbed('video')"
                                             :aria-pressed="activeEmbed === 'video'"
-                                            :class="activeEmbed === 'video' ? 'bg-zinc-200 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-50' : 'text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100'"
-                                            class="flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold uppercase tracking-[0.15em] transition-colors">
+                                            :class="activeEmbed === 'video' ? 'border-muted bg-surface text-fg shadow-card' : 'border-transparent text-muted hover:border-line hover:text-fg'"
+                                            class="flex flex-1 items-center justify-center gap-2 rounded-md border px-3 py-2 text-xs font-semibold uppercase tracking-[0.1em] transition-colors focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-accent-ring">
                                             <svg aria-hidden="true" class="h-3.5 w-3.5" fill="none"
                                                 stroke="currentColor" viewBox="0 0 24 24">
                                                 <rect x="3.5" y="5" width="17" height="14" rx="2" />
@@ -805,9 +366,9 @@
                                         </button>
                                     </div>
 
-                                    <div class="bg-zinc-950 p-2 sm:p-3">
+                                    <div class="bg-surface p-2 sm:p-3">
                                         <div
-                                            class="relative h-[23rem] w-full min-w-0 max-w-full overflow-hidden rounded-xl bg-zinc-900 sm:h-[28rem] lg:h-[31rem]">
+                                            class="relative h-[23rem] w-full min-w-0 max-w-full overflow-hidden rounded-md border border-line bg-black sm:h-[28rem] lg:h-[31rem]">
                                             <div x-show="activeEmbed === 'map'" x-transition.opacity.duration.300ms
                                                 class="absolute inset-0 min-w-0 w-full">
                                                 <iframe class="block h-full w-full min-w-0 max-w-full border-0"
@@ -829,32 +390,31 @@
                                     </div>
 
                                     <div
-                                        class="flex flex-col gap-3 border-t border-zinc-200 px-5 py-4 dark:border-zinc-800 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-                                        <p class="text-sm text-zinc-500 dark:text-zinc-400"
+                                        class="flex flex-col gap-3 border-t border-line px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+                                        <p class="text-sm text-muted"
                                             x-text="activeEmbed === 'video' ? 'Watch the YouTube video.' : 'Satellite view centered on the recorded coordinates.'">
                                         </p>
                                         <a x-show="activeEmbed === 'video'" x-cloak
                                             :href="youtubeWatchUrl(activeCamp.video_id)" target="_blank"
                                             rel="noopener noreferrer"
-                                            class="hover-underline shrink-0 text-xs font-medium text-sky-700 dark:text-sky-300">
+                                            class="shrink-0 text-xs font-medium text-muted underline-offset-4 transition-colors hover:text-fg hover:underline">
                                             Open YouTube ↗
                                         </a>
                                         <a x-show="activeEmbed === 'map'" x-cloak :href="mapUrl(activeCamp.location)"
                                             target="_blank" rel="noopener noreferrer"
-                                            class="hover-underline shrink-0 text-xs font-medium text-sky-700 dark:text-sky-300">
+                                            class="shrink-0 text-xs font-medium text-muted underline-offset-4 transition-colors hover:text-fg hover:underline">
                                             Open satellite map ↗
                                         </a>
                                     </div>
 
-                                    <div
-                                        class="flex items-center justify-center gap-2 border-t border-zinc-200 py-3 dark:border-zinc-800">
+                                    <div class="flex items-center justify-center gap-2 border-t border-line py-3">
                                         <button type="button" @click="setEmbed('map')"
                                             class="h-1.5 rounded-full transition-all"
-                                            :class="activeEmbed === 'map' ? 'w-7 bg-zinc-500 dark:bg-zinc-500' : 'w-1.5 bg-zinc-300 hover:bg-zinc-400 dark:bg-zinc-700 dark:hover:bg-zinc-500'"
+                                            :class="activeEmbed === 'map' ? 'w-7 bg-accent' : 'w-1.5 bg-line hover:bg-muted'"
                                             aria-label="Show satellite map"></button>
                                         <button type="button" @click="setEmbed('video')"
                                             class="h-1.5 rounded-full transition-all"
-                                            :class="activeEmbed === 'video' ? 'w-7 bg-zinc-500 dark:bg-zinc-500' : 'w-1.5 bg-zinc-300 hover:bg-zinc-400 dark:bg-zinc-700 dark:hover:bg-zinc-500'"
+                                            :class="activeEmbed === 'video' ? 'w-7 bg-accent' : 'w-1.5 bg-line hover:bg-muted'"
                                             aria-label="Show video"></button>
                                     </div>
                                 </div>
@@ -862,9 +422,9 @@
                         </template>
 
                         <div x-show="!activeCamp" x-cloak
-                            class="flex min-h-[32rem] flex-col items-center justify-center rounded-2xl border border-dashed border-zinc-300 bg-zinc-50 p-8 text-center dark:border-zinc-700 dark:bg-zinc-900/30">
+                            class="flex min-h-[32rem] flex-col items-center justify-center rounded-lg border border-dashed border-line bg-card p-8 text-center">
                             <div
-                                class="flex h-14 w-14 items-center justify-center rounded-full bg-zinc-100 text-zinc-400 dark:bg-zinc-800">
+                                class="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-surface text-muted">
                                 <svg aria-hidden="true" class="h-6 w-6" fill="none" stroke="currentColor"
                                     viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
@@ -873,8 +433,8 @@
                                         d="M19.5 10.5c0 4.5-7.5 9-7.5 9s-7.5-4.5-7.5-9a7.5 7.5 0 1115 0z" />
                                 </svg>
                             </div>
-                            <h2 class="mt-5 text-xl font-semibold">No location selected</h2>
-                            <p class="mt-2 max-w-xs text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">
+                            <h2 class="mt-5 text-xl font-semibold text-fg">No location selected</h2>
+                            <p class="mt-2 max-w-xs text-sm leading-relaxed text-muted">
                                 Adjust your search or filters to bring a camp back into view.
                             </p>
                         </div>
@@ -883,8 +443,9 @@
             </main>
 
             <footer
-                class="mt-20 flex flex-col items-center gap-3 border-t border-zinc-200 pt-6 text-center text-sm text-zinc-500 dark:border-zinc-800 dark:text-zinc-400">
-                <p class="font-mono text-[11px] uppercase tracking-[0.2em]">Made with ❤️ and ☕ by Fans for Fans</p>
+                class="mt-20 flex flex-col items-center gap-3 border-t border-line pt-6 text-center text-sm text-muted">
+                <p class="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">Made with ❤️ and ☕ by Fans
+                    for Fans</p>
                 <p>
                     I'm not a GeoGuessr expert, some of the locations aren't pinpoint accurate. Feel free to contribute!
                     🙂
@@ -893,22 +454,22 @@
                     class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium">
                     <a href="https://github.com/moonbrooke/hunker-down-explorer" target="_blank"
                         rel="noopener noreferrer"
-                        class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100">
+                        class="text-muted underline-offset-4 transition-colors hover:text-fg hover:underline">
                         GitHub
                     </a>
                     <a href="https://github.com/moonbrooke/hunker-down-explorer/blob/main/CONTRIBUTING.md"
                         target="_blank" rel="noopener noreferrer"
-                        class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100">
+                        class="text-muted underline-offset-4 transition-colors hover:text-fg hover:underline">
                         Contribute
                     </a>
                     <a href="https://github.com/moonbrooke/hunker-down-explorer/blob/main/DISCLAIMER.md" target="_blank"
                         rel="noopener noreferrer"
-                        class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100">
+                        class="text-muted underline-offset-4 transition-colors hover:text-fg hover:underline">
                         Disclaimer/ToS
                     </a>
                     <a href="https://github.com/moonbrooke/hunker-down-explorer/blob/main/PRIVACY.md" target="_blank"
                         rel="noopener noreferrer"
-                        class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100">
+                        class="text-muted underline-offset-4 transition-colors hover:text-fg hover:underline">
                         Privacy Policy
                     </a>
                 </nav>
